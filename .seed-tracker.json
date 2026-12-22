@@ -26,8 +26,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-21T10:46:27.362Z"
+    },
+    "Q0.76": {
+      "questionId": "Q0.76",
+      "title": "Consecutive Number Triangle Pattern",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T16:43:33.662Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T10:46:27.362Z"
+  "lastSynced": "2026-12-22T16:43:33.662Z"
 }
