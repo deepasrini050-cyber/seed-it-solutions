@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
       "lastSolvedAt": "2026-12-25T06:31:52.606Z"
+    },
+    "Q0.269": {
+      "questionId": "Q0.269",
+      "title": "Most Frequent Character in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
+      "lastSolvedAt": "2026-12-25T07:06:26.002Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T07:06:21.640Z"
+  "lastSynced": "2026-12-25T07:06:26.002Z"
 }
