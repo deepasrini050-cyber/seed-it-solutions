@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-25T05:29:15.075Z"
+    },
+    "Q0.179": {
+      "questionId": "Q0.179",
+      "title": "Frequency of Each Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
+      "lastSolvedAt": "2026-12-25T06:31:08.705Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T05:29:15.075Z"
+  "lastSynced": "2026-12-25T06:31:08.705Z"
 }
