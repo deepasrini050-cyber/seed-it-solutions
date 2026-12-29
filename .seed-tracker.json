@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
       "lastSolvedAt": "2026-12-25T07:06:26.002Z"
+    },
+    "Q0.271": {
+      "questionId": "Q0.271",
+      "title": "Print Duplicate Characters in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
+      "lastSolvedAt": "2026-12-29T02:46:45.524Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T07:06:26.002Z"
+  "lastSynced": "2026-12-29T02:46:45.524Z"
 }
