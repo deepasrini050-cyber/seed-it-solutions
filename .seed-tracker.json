@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
       "lastSolvedAt": "2026-12-29T10:16:39.531Z"
+    },
+    "Q0.233": {
+      "questionId": "Q0.233",
+      "title": "Count Elements Greater Than All Prior Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
+      "lastSolvedAt": "2026-12-30T02:39:25.713Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T10:16:39.531Z"
+  "lastSynced": "2026-12-30T02:39:25.713Z"
 }
