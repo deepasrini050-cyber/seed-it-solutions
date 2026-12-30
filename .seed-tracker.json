@@ -195,8 +195,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
       "lastSolvedAt": "2026-12-30T02:39:25.713Z"
+    },
+    "Q0.174": {
+      "questionId": "Q0.174",
+      "title": "Find Maximum Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
+      "lastSolvedAt": "2026-12-30T02:39:54.855Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T02:39:25.713Z"
+  "lastSynced": "2026-12-30T02:39:54.855Z"
 }
